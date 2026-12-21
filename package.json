@@ -7,14 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cv": "\"C:/Program Files/Google/Chrome/Application/chrome.exe\" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=public/Anyia_Joyce_Elurihu_CV.pdf cv/cv.html"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-github-calendar": "^5.0.5",
-    "resend": "^6.10.0"
+    "resend": "^6.10.0",
+    "simple-icons": "^16.41.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
