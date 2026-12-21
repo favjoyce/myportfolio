@@ -92,12 +92,16 @@ function Hero() {
 
       <div className="hero-stage">
         <svg className="hero-word" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-          <defs><path id="hero-curve" d="M 10 270 Q 600 90 1190 270" /></defs>
-          <text>
-            <textPath href="#hero-curve" startOffset="50%" textAnchor="middle" textLength="1170" lengthAdjust="spacingAndGlyphs">
-              PORTFOLIO
-            </textPath>
-          </text>
+          {/* Letters are squeezed with scale() (Safari ignores textLength on textPath), and the
+              curve has straight run-offs at each end so no glyph ever falls off the path. */}
+          <defs><path id="hero-curve" d="M -680 324 L -383 270 Q 600 90 1583 270 L 1880 324" /></defs>
+          <g transform="translate(600 0) scale(0.6 1) translate(-600 0)">
+            <text>
+              <textPath href="#hero-curve" startOffset="50%" textAnchor="middle">
+                PORTFOLIO
+              </textPath>
+            </text>
+          </g>
         </svg>
         <img className="hero-figure" src={PHOTOS.meGownCutout} alt="Anyia Joyce Elurihu" />
       </div>
