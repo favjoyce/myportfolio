@@ -172,7 +172,7 @@
   font-family: var(--display); font-weight: 900; font-stretch: 125%;
   font-size: clamp(3.5rem, 11vw, 9rem); line-height: 1; letter-spacing: -0.03em;
   white-space: nowrap; padding-right: 0.3em;
-  animation: slide 40s linear infinite;
+  animation: slide 75s linear infinite;
 }
 @keyframes slide { to { transform: translateX(-100%); } }
 .sticker {
@@ -348,16 +348,28 @@ a.count:hover { color: var(--red); }
 .pin { position: absolute; z-index: 5; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0 22%, #e9e7e1 45%, #b9b6ae 100%); box-shadow: 0 3px 4px rgba(0, 0, 0, 0.45), inset 0 -2px 3px rgba(0, 0, 0, 0.2); }
 .pin::after { content: ''; position: absolute; left: 50%; top: 70%; width: 2px; height: 10px; background: linear-gradient(#888, #444); transform: translateX(-50%) rotate(18deg); transform-origin: top; z-index: -1; }
 .pin.dark { background: radial-gradient(circle at 35% 30%, #777 0 15%, #222 50%, #000 100%); }
-.cutout .pin { top: -9px; left: 50%; translate: -50% 0; }
-.sticker .pin { top: -12px; left: 18px; width: 18px; height: 18px; }
+.cutout .pin { top: 2px; left: 50%; translate: -50% 0; }
 
 /* ══════════════ Name band & photos ══════════════ */
 .marquee-tilt.rev { margin-top: -0.15em; }
-.marquee-tilt.rev .marquee span { animation-direction: reverse; animation-duration: 55s; }
+.marquee-tilt.rev .marquee span { animation-direction: reverse; animation-duration: 95s; }
 .marquee.outline span { color: transparent; -webkit-text-stroke: 2px rgba(246, 245, 241, 0.55); }
 
 .name-band { position: relative; }
-.cutout { position: absolute; left: 50%; top: 50%; z-index: 3; width: clamp(150px, 21vw, 270px); transform: translate(-50%, -50%) rotate(-3deg); filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.35)); }
+/* Name lane on the left, photo pinned in its own column on the right: nothing overlaps. */
+.band.name-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem); padding-right: clamp(1.25rem, 5vw, 4.5rem);
+}
+.band-rows {
+  min-width: 0; overflow: hidden; display: flex; flex-direction: column; gap: 1.1rem; padding: 0.6rem 0;
+  -webkit-mask-image: linear-gradient(to right, #000 82%, transparent);
+          mask-image: linear-gradient(to right, #000 82%, transparent);
+}
+.name-grid .sticker { position: relative; z-index: 2; }
+.name-grid .sticker.s1 { top: auto; left: auto; align-self: flex-start; margin-left: clamp(1.25rem, 6vw, 5rem); }
+.name-grid .sticker.s2 { bottom: auto; right: auto; align-self: flex-end; margin-right: 18%; }
+.cutout { position: relative; z-index: 3; width: clamp(150px, 17vw, 230px); transform: rotate(3deg); filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.45)); }
 .cutout-red { background: var(--red); padding: 9px; }
 .cutout-red img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; }
 
@@ -375,7 +387,13 @@ a.count:hover { color: var(--red); }
 .sec-head::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform 0.9s 0.15s cubic-bezier(0.7, 0, 0.2, 1); }
 .sec-head.in::after { transform: scaleX(1); }
 
-@media (max-width: 640px) { .cutout { width: 120px; left: 72%; } }
+@media (max-width: 640px) {
+  .band.name-grid { grid-template-columns: 1fr; padding-right: 0; row-gap: 1.6rem; }
+  .name-grid .cutout { order: -1; justify-self: center; width: 150px; }
+  .band-rows { -webkit-mask-image: none; mask-image: none; }
+  .name-grid .sticker.s1 { margin-left: 1rem; }
+  .name-grid .sticker.s2 { margin-right: 1rem; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: rotate(var(--tilt, 0deg)); transition: none; }

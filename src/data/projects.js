@@ -15,13 +15,12 @@ import watchmates from '../assets/watchmates.png'
 import ykff from '../assets/ykff.webp'
 import evcars from '../assets/evcars.webp'
 import olanrewaju from '../assets/olanrewaju.png'
-import meBlackSuit from '../assets/me-black-suit.jpg'
-import meRedTie from '../assets/me-red-tie.jpg'
-import meWhiteSuit from '../assets/me-white-suit.jpg'
-import meBlackDress from '../assets/me-black-dress.jpg'
-import meGownCutout from '../assets/me-gown-cutout.png'
+import meBurgundyDress from '../assets/me-burgundy-dress.jpg'
+import meBurgundyCutout from '../assets/me-burgundy-cutout.png'
+import meGreenSuit from '../assets/me-green-suit.jpg'
+import meNavySuit from '../assets/me-navy-suit.jpg'
 
-export const PHOTOS = { meBlackSuit, meRedTie, meWhiteSuit, meBlackDress, meGownCutout }
+export const PHOTOS = { meBurgundyDress, meBurgundyCutout, meGreenSuit, meNavySuit }
 import medcore from '../assets/medcore.png'
 import esteem from '../assets/esteem.png'
 import esteemadmin from '../assets/esteemadmn.png'
@@ -170,7 +169,7 @@ export const SOCIALS = [
   { name: 'GitHub', handle: GITHUB_USERNAME, href: GH },
   { name: 'LinkedIn', handle: 'anyia-favour', href: 'https://www.linkedin.com/in/anyia-favour-803842313/' },
   { name: 'X', handle: '@Tha_coder', href: 'https://x.com/Tha_coder' },
-  { name: 'Instagram', handle: '@thacoder', href: 'https://www.instagram.com/thacoder/' },
+  { name: 'Instagram', handle: '@fave_software_engineer', href: 'https://www.instagram.com/fave_software_engineer/' },
   { name: 'YouTube', handle: 'Code with Joyce', href: 'https://www.youtube.com/@CodewithJoyce' },
 ]
 

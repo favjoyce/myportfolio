@@ -103,7 +103,7 @@ function Hero() {
             </text>
           </g>
         </svg>
-        <img className="hero-figure" src={PHOTOS.meGownCutout} alt="Anyia Joyce Elurihu" />
+        <img className="hero-figure" src={PHOTOS.meBurgundyCutout} alt="Anyia Joyce Elurihu" />
       </div>
 
       <div className="hero-bottom">
@@ -138,7 +138,7 @@ function Hello() {
             <div className="id-top">
               <span className="dot" /> Available for work
             </div>
-            <div className="id-photo"><img src={PHOTOS.meBlackSuit} alt="Anyia Joyce Elurihu" /></div>
+            <div className="id-photo"><img src={PHOTOS.meGreenSuit} alt="Anyia Joyce Elurihu" /></div>
             <div className="id-name">Anyia Joyce Elurihu</div>
             <div className="id-role">Software &amp; AI Engineer</div>
             <a className="id-cv" href="/Anyia_Joyce_Elurihu_CV.pdf" download>Download CV ↓</a>
@@ -196,19 +196,22 @@ function NameBand() {
   return (
     <div className="band-wrap name-band" aria-hidden="true">
       <Torn seed={7} depth={22} className="band-paper">
-        <Torn seed={19} depth={14} className="band">
-          <div className="marquee-tilt"><div className="marquee"><span>{row}</span><span>{row}</span></div></div>
-          <div className="marquee-tilt rev"><div className="marquee outline"><span>{row}</span><span>{row}</span></div></div>
-          <div className="sticker s1"><span className="pin dark" />Software + AI Engineer</div>
-          <div className="sticker s2">React · Spring Boot · LLMs</div>
+        <Torn seed={19} depth={14} className="band name-grid">
+          {/* The name scrolls in its own lane; the photo has its own column, so it never covers the name. */}
+          <div className="band-rows">
+            <div className="sticker s1">Software + AI Engineer</div>
+            <div className="marquee-tilt"><div className="marquee"><span>{row}</span><span>{row}</span></div></div>
+            <div className="marquee-tilt rev"><div className="marquee outline"><span>{row}</span><span>{row}</span></div></div>
+            <div className="sticker s2">React · Spring Boot · LLMs</div>
+          </div>
+          <div className="cutout">
+            <Torn seed={88} depth={10} className="cutout-red reveal" style={{ '--tilt': '0deg' }}>
+              <img src={PHOTOS.meNavySuit} alt="" />
+            </Torn>
+            <span className="pin" />
+          </div>
         </Torn>
       </Torn>
-      <div className="cutout">
-        <span className="pin" />
-        <Torn seed={88} depth={10} className="cutout-red reveal" style={{ '--tilt': '0deg' }}>
-          <img src={PHOTOS.meWhiteSuit} alt="" />
-        </Torn>
-      </div>
     </div>
   )
 }
@@ -368,7 +371,7 @@ function Contact() {
                 <h2 className="display huge">LET'S<br />TALK<span className="red">.</span></h2>
                 <figure className="mini-pol">
                   <span className="tape" />
-                  <img src={PHOTOS.meRedTie} alt="Anyia Joyce Elurihu" />
+                  <img src={PHOTOS.meBurgundyDress} alt="Anyia Joyce Elurihu" />
                   <figcaption>say hi!</figcaption>
                 </figure>
               </div>
