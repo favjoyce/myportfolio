@@ -397,6 +397,21 @@ function Contact() {
   )
 }
 
+const WHATSAPP_NUMBER = '2347017527538'
+const WHATSAPP_MESSAGE = "Hi Joyce, I saw your portfolio and I'd like to chat."
+
+function WhatsAppButton() {
+  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`
+  return (
+    <a className="wa-float" href={href} target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="currentColor">
+        <path d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.22 29 29 23.18 29 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.2 16c0-5.98 4.86-10.84 10.84-10.84 5.97 0 10.8 4.86 10.8 10.84 0 5.97-4.83 10.8-10.8 10.8Zm5.94-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.74.16-.22.33-.85 1.06-1.04 1.28-.19.22-.38.25-.71.08-.33-.16-1.38-.51-2.63-1.62-.97-.87-1.63-1.94-1.82-2.27-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.42.19-1.55-.08-.14-.3-.22-.63-.38Z" />
+      </svg>
+      <span className="wa-tip">Chat on WhatsApp</span>
+    </a>
+  )
+}
+
 export default function Portfolio() {
   useReveal()
   useScrollVar()
@@ -409,6 +424,7 @@ export default function Portfolio() {
       <Work />
       <Services />
       <Contact />
+      <WhatsAppButton />
     </div>
   )
 }

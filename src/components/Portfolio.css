@@ -403,3 +403,20 @@ a.count:hover { color: var(--red); }
   .hello-right .tile { opacity: 1; transition: none; }
   .sec-head::after { transform: none; transition: none; }
 }
+
+/* Floating WhatsApp button */
+.paper > .wa-float {
+  position: fixed; right: clamp(1rem, 3vw, 1.75rem); bottom: calc(clamp(1rem, 3vw, 1.75rem) + env(safe-area-inset-bottom, 0px)); z-index: 90;
+  width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
+  background: #25d366; color: #fff; text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.wa-float::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: #25d366; z-index: -1; animation: wa-pulse 2.4s ease-out infinite; }
+.wa-float:hover, .wa-float:focus-visible { transform: scale(1.08); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3); }
+.wa-float:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wa-tip { position: absolute; right: calc(100% + 10px); top: 50%; transform: translateY(-50%); white-space: nowrap; font-family: var(--mono); font-size: 0.7rem; background: var(--ink); color: #fff; padding: 0.3rem 0.55rem; opacity: 0; pointer-events: none; transition: opacity 0.15s; }
+.wa-float:hover .wa-tip, .wa-float:focus-visible .wa-tip { opacity: 1; }
+@keyframes wa-pulse { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(1.6); opacity: 0; } }
+@media (max-width: 640px) { .paper > .wa-float { width: 52px; height: 52px; } .wa-tip { display: none; } }
+@media (prefers-reduced-motion: reduce) { .wa-float::before { animation: none; display: none; } }
