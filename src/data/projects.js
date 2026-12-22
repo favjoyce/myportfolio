@@ -1,30 +1,30 @@
 import { siJavascript, siTypescript, siReact, siNextdotjs, siExpo, siOpenjdk, siSpringboot, siNodedotjs, siDocker, siKubernetes, siApachekafka } from 'simple-icons'
-import fver from '../assets/fver.png'
-import pexels from '../assets/pexel.png'
-import atla from '../assets/atla.png'
-import fstudy from '../assets/fstudy.png'
-import oldport from '../assets/oldport.png'
-import medum from '../assets/medum.png'
-import febase from '../assets/febase.png'
-import utva from '../assets/utva.png'
-import vica from '../assets/vica.png'
-import cover from '../assets/cover.png'
+import fver from '../assets/fver.webp'
+import pexels from '../assets/pexel.webp'
+import atla from '../assets/atla.webp'
+import fstudy from '../assets/fstudy.webp'
+import oldport from '../assets/oldport.webp'
+import medum from '../assets/medum.webp'
+import febase from '../assets/febase.webp'
+import utva from '../assets/utva.webp'
+import vica from '../assets/vica.webp'
+import cover from '../assets/cover.webp'
 import gracedSite from '../assets/graced-site.webp'
 import sabiprop from '../assets/sabiprop.webp'
-import watchmates from '../assets/watchmates.png'
+import watchmates from '../assets/watchmates.webp'
 import ykff from '../assets/ykff.webp'
 import evcars from '../assets/evcars.webp'
-import olanrewaju from '../assets/olanrewaju.png'
+import olanrewaju from '../assets/olanrewaju.webp'
 import meBurgundyDress from '../assets/me-burgundy-dress.jpg'
-import meBurgundyCutout from '../assets/me-burgundy-cutout.png'
+import meBurgundyCutout from '../assets/me-burgundy-cutout.webp'
 import meGreenSuit from '../assets/me-green-suit.jpg'
 import meNavySuit from '../assets/me-navy-suit.jpg'
 
 export const PHOTOS = { meBurgundyDress, meBurgundyCutout, meGreenSuit, meNavySuit }
-import medcore from '../assets/medcore.png'
-import esteem from '../assets/esteem.png'
-import esteemadmin from '../assets/esteemadmn.png'
-import mydonation from '../assets/mydonationn.png'
+import medcore from '../assets/medcore.webp'
+import esteem from '../assets/esteem.webp'
+import esteemadmin from '../assets/esteemadmn.webp'
+import mydonation from '../assets/mydonationn.webp'
 import mindhaven from '../assets/mndhaven.jpeg'
 import lnedln from '../assets/lnedln.jpeg'
 import locaton from '../assets/locaton.jpeg'
@@ -47,7 +47,7 @@ export const PROJECTS = [
   { id: 'sabiprop', featured: true, cat: 'personal', name: 'SabiProp', year: 2026, image: sabiprop,
     desc: 'Website, AI sales assistant and CRM for realtors, all in one login. Agents pick a template for their own site, an AI assistant learns their listings, answers buyers day and night and books inspections, and every enquiry lands in a CRM so no buyer gets forgotten.',
     url: 'https://www.sabiprop.com/', repo: null, tech: ['Next.js', 'AI assistant', 'CRM'] },
-  { id: 'watchmates', featured: true, cat: 'personal', name: 'MyWatchmates', year: 2026, image: watchmates,
+  { id: 'watchmates', featured: true, cat: 'client', name: 'MyWatchmates', year: 2026, image: watchmates,
     desc: 'Turns devotion, learning and long-form video into a shared habit for diasporas, couples and friends. Synced playback in one link per space, time-zone aware reminders, notes and chat beside the video, streaks, and a give button that detects QR codes or payment links on screen and settles gifts to the creator through Payaza.',
     url: 'https://www.mywatchmates.com/', repo: null, tech: ['React', 'Vite', 'Payaza'] },
   { id: 'evcars', featured: true, cat: 'client', name: 'Everything Electric Cars', year: 2026, image: evcars,

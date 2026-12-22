@@ -181,9 +181,9 @@ function Hello() {
           ))}
         </div>
         <h3 className="display sm">EXPERIENCE</h3>
-        <div className="entry"><span className="when">Built</span><strong>Graced · SabiProp · MyWatchmates</strong><span>Products from idea to launch</span></div>
-        <div className="entry"><span className="when">Client</span><strong>Everything Electric Cars · YKFF</strong><span>Web platforms</span></div>
-        <div className="entry"><span className="when">Client</span><strong>MyDonation</strong><span>Frontend Engineer</span></div>
+        <div className="entry"><span className="when">Built</span><strong>Graced · SabiProp</strong><span>Products from idea to launch</span></div>
+        <div className="entry"><span className="when">Client</span><strong>Everything Electric Cars · YKFF · Gideon Olanrewaju</strong><span>Web platforms</span></div>
+        <div className="entry"><span className="when">Client</span><strong>MyDonation · MyWatchmates</strong><span>Frontend Engineer</span></div>
         <div className="entry"><span className="when">Client</span><strong>Esteem Glorich Properties</strong><span>Full-Stack &amp; AI Engineer</span></div>
       </div>
     </section>
@@ -303,7 +303,7 @@ function Work() {
       {rest.length > 8 && (
         <div className="more">
           <button className="btn" onClick={() => setShowAll(v => !v)}>
-            {showAll ? 'Show less' : `Show all ${rest.length}`}
+            {showAll ? 'Show less' : `Show ${rest.length - shown.length} more projects`}
           </button>
         </div>
       )}
